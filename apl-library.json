@@ -1,20 +1,20 @@
 {
-  "name": "chenmo",
-  "package": "chenmo",
-  "version": "1.0.0",
-  "title": "مكتبة chenmo — مكتبة chenmo للغة APL للغة APL",
-  "description": "مكتبة chenmo للغة APL. كلمات عربية للغة APL تلف حزمة chenmo.",
-  "entry": "chenmo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "chenmo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "chenmo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-chenmo"
+ "name": "chenmo",
+ "package": "chenmo",
+ "version": "1.0.0",
+ "title": "مكتبة chenmo للغة APL",
+ "description": "مكتبة chenmo للغة APL. كلمات عربية للغة APL تلف حزمة chenmo.",
+ "entry": "chenmo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "chenmo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "chenmo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-chenmo"
 }
