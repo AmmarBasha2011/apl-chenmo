@@ -3,7 +3,7 @@
  "package": "chenmo",
  "version": "1.0.0",
  "title": "مكتبة chenmo للغة APL",
- "description": "مكتبة chenmo للغة APL. كلمات عربية للغة APL تلف حزمة chenmo.",
+ "description": "بناء عوالم خيالية منظمة بأسماء عربية: قراءة الإعدادات وإعداد واجهة النموذج.",
  "entry": "chenmo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
